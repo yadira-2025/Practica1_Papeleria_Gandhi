@@ -7,4 +7,4 @@ const EsquemaProductos = new Schema({
 }) // Esqueleto o campos de una tabla //
 
 
-export const Tabla  = new model("Tabla de productos", EsquemaProductos) // 
+export const TablaProductos  = new model("Tabla de productos", EsquemaProductos) // 
